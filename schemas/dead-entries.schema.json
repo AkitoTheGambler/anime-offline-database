@@ -1,6 +1,6 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://github.com/cedya77/anime-offline-database/raw/main/schemas/dead-entries.schema.json",
+    "$id": "https://github.com/AkitoTheGambler/anime-offline-database/raw/main/schemas/dead-entries.schema.json",
     "title": "List of dead entries for anime-offline-database",
     "description": "A list of anime IDs resulting in a 'not found' error or which would lead to adult content which is not publicly available. Basically anime IDs which don't require any further download attempt.",
     "type": "object",
@@ -33,7 +33,7 @@
         "repository": {
             "description": "URL of this github repository which is the source of the dataset.",
             "type": "string",
-            "const": "https://github.com/cedya77/anime-offline-database"
+            "const": "https://github.com/AkitoTheGambler/anime-offline-database"
         },
         "lastUpdate": {
             "description": "The date on which the file was updated in the format: YYYY-MM-DD.",

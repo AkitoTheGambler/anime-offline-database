@@ -1,6 +1,6 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://github.com/cedya77/anime-offline-database/raw/main/schemas/anime-offline-database-minified.schema.json",
+    "$id": "https://github.com/AkitoTheGambler/anime-offline-database/raw/main/schemas/anime-offline-database-minified.schema.json",
     "title": "anime-offline-database",
     "description": "A JSON based anime dataset containing the most important meta data as well as cross references to various anime sites such as MAL, ANIDB, ANILIST, KITSU and more...",
     "type": "object",
@@ -35,7 +35,7 @@
         "repository": {
             "description": "URL of this github repository which is the source of the dataset.",
             "type": "string",
-            "const": "https://github.com/cedya77/anime-offline-database"
+            "const": "https://github.com/AkitoTheGambler/anime-offline-database"
         },
         "scoreRange": {
             "description": "Describes the upper and lower boundaries of a score.",
