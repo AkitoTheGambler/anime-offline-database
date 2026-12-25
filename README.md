@@ -12,22 +12,22 @@ carried forward rather than rediscovered.
 
 <!-- statistics -->
 ## Statistics
-Update **week 36 [2026]**
+Update **week 52 [2026]**
 
-The dataset consists of **38137** entries _(76% reviewed)_ composed of:
+The dataset consists of **39138** entries _(70% reviewed)_ composed of:
 
 | Number of entries | Metadata provider |
 |-------------------|-------------------|
-| 30786 | [myanimelist.net](https://myanimelist.net) |
-| 26887 | [anime-planet.com](https://anime-planet.com) |
-| 22247 | [kitsu.app](https://kitsu.app) |
-| 21105 | [anisearch.com](https://anisearch.com) |
-| 20803 | [anilist.co](https://anilist.co) |
-| 14621 | [anidb.net](https://anidb.net) |
-| 14612 | [simkl.com](https://simkl.com) |
-| 14612 | [animecountdown.com](https://animecountdown.com) |
-| 12703 | [animenewsnetwork.com](https://animenewsnetwork.com) |
-| 12353 | [livechart.me](https://livechart.me) |
+| 31385 | [myanimelist.net](https://myanimelist.net) |
+| 26956 | [anime-planet.com](https://anime-planet.com) |
+| 22587 | [kitsu.app](https://kitsu.app) |
+| 21510 | [anisearch.com](https://anisearch.com) |
+| 21044 | [anilist.co](https://anilist.co) |
+| 16484 | [anidb.net](https://anidb.net) |
+| 14621 | [simkl.com](https://simkl.com) |
+| 14621 | [animecountdown.com](https://animecountdown.com) |
+| 12937 | [animenewsnetwork.com](https://animenewsnetwork.com) |
+| 12411 | [livechart.me](https://livechart.me) |
 <!-- /statistics -->
 
 ## Getting the data
